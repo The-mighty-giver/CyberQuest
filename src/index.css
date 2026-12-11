@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'BotTactixDisplay';
+  src: url('/brand/fonts/orbitron-latin-700.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'BotTactixDisplay';
+  src: url('/brand/fonts/orbitron-latin-900.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'BotTactixHeading';
+  src: url('/brand/fonts/montserrat-latin-600.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'BotTactixHeading';
+  src: url('/brand/fonts/montserrat-latin-700.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'BotTactixBody';
+  src: url('/brand/fonts/nunito-sans-latin-400.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'BotTactixBody';
+  src: url('/brand/fonts/nunito-sans-latin-600.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'BotTactixBody';
+  src: url('/brand/fonts/nunito-sans-latin-700.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --bt-navy: #0B1533;
+  --bt-navy-deep: #070E24;
+  --bt-navy-card: #101D42;
+  --bt-blue: #1E8BFF;
+  --bt-blue-text: #0F6FDB;
+  --bt-green: #22B573;
+  --bt-green-text: #137A4B;
+  --bt-orange: #FF8A1F;
+  --bt-orange-text: #A04E00;
+  --bt-magenta: #A3195B;
+  --bt-pink: #EA6AA6;
+  --bt-cloud: #F4F7FC;
+  --bt-slate: #5B6785;
+  --bt-white: #FFFFFF;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100vh;
+    background-color: var(--bt-navy);
+    color: var(--bt-cloud);
+    font-family: 'BotTactixBody', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+
+  h1, h2, h3 {
+    font-family: 'BotTactixHeading', system-ui, sans-serif;
+  }
+}
+
+.font-bt-display {
+  font-family: 'BotTactixDisplay', 'BotTactixHeading', sans-serif;
+}
+
+.bt-circuit-bg {
+  background-color: #0B1533;
+  background-image: url('/brand/tile-circuit-dark.svg');
+  background-repeat: repeat;
+  background-size: 360px 360px;
+}
+
+.bt-isogrid-bg {
+  background-color: #0B1533;
+  background-image: url('/brand/tile-isogrid-dark.svg');
+  background-repeat: repeat;
+  background-size: 160px 160px;
+}
+
+/* Custom subtle scrollbars matching BT Navy & Tactix Blue */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #070E24;
+}
+::-webkit-scrollbar-thumb {
+  background: #253663;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #1E8BFF;
+}
+
+@keyframes pop-success {
+  0% { transform: scale(0.92); opacity: 0; }
+  60% { transform: scale(1.04); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.animate-pop-success {
+  animation: pop-success 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}

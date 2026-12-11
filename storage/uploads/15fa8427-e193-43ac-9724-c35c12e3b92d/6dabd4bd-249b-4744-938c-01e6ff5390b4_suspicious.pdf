@@ -1,0 +1,26 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 94 >>
+stream
+BT
+/F1 12 Tf
+72 720 Td
+(Nothing suspicious on page 1. Always inspect document metadata!) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Title (Academy Annual Science Fair) /Author (Inspector Gadget) /Subject (Public Schedule) /Keywords (schedule, cyber, CYBERQUEST{pdf_metadata_detective}) /Creator (LibreOffice Writer) /Producer (CyberQuest Evidence Lab) /CreationDate (D:20261015143000Z) >>
+endobj
+trailer
+<< /Root 1 0 R /Info 5 0 R >>
+%%EOF
